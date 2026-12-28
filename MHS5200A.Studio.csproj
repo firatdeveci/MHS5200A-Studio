@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Assets\SignalGenerator.ico</ApplicationIcon>
+    <AssemblyTitle>MHS-5200A Signal Generator</AssemblyTitle>
+    <PathMap>$(MSBuildProjectDirectory)=/_/MHS5200A-Studio</PathMap>
+    <Product>MHS-5200A Signal Generator</Product>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.IO.Ports" Version="10.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\SignalGenerator.ico" />
+  </ItemGroup>
+</Project>
+

@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+# Dağıtım EXE'si GitHub Releases üzerinden paylaşılır
+/MHS-5200A.exe
